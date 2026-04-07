@@ -23,13 +23,31 @@ async function startServer() {
     res.json({ status: "success", message: "Consultation initialized successfully." });
   });
 
+  console.log("NODE_ENV is:", process.env.NODE_ENV);
+
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {
+    console.log("Setting up Vite dev server...");
     const vite = await createViteServer({
       server: { middlewareMode: true },
-      appType: "spa",
+      appType: "custom",
     });
     app.use(vite.middlewares);
+    
+    // Ensure the SPA index.html is served for all non-API routes in dev
+    app.get("*", async (req, res, next) => {
+      console.log("Wildcard route hit for:", req.originalUrl);
+      const url = req.originalUrl;
+      try {
+        const fs = await import('fs');
+        let template = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf-8');
+        let html = await vite.transformIndexHtml(url, template);
+        res.status(200).set({ 'Content-Type': 'text/html' }).end(html);
+      } catch (e) {
+        vite.ssrFixStacktrace(e as Error);
+        next(e);
+      }
+    });
   } else {
     const distPath = path.join(process.cwd(), "dist");
     app.use(express.static(distPath));

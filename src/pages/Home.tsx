@@ -74,7 +74,7 @@ const BentoGrid = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-auto md:auto-rows-[300px]">
           <Link to="/services" className="md:col-span-2 md:row-span-2 bg-ink rounded-[24px] border-4 border-ink p-8 relative overflow-hidden group hover:translate-x-[4px] hover:-translate-y-[4px] transition-transform min-h-[400px] md:min-h-0 block">
-            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=1200&ixlib=rb-4.0.3')] bg-cover bg-center opacity-40 mix-blend-overlay transition-all duration-500"></div>
+            <div className="absolute inset-0 bg-[url('/assets/images/dump_truck.png')] bg-cover bg-center opacity-40 mix-blend-overlay transition-all duration-500"></div>
             <div className="relative z-10 h-full flex flex-col justify-between">
               <div className="bg-primary text-ink font-bold px-4 py-1 rounded-full w-fit border-2 border-ink uppercase text-sm">Primary Service</div>
               <div>
@@ -110,7 +110,7 @@ const EquipmentGrid = () => {
     { title: "Excavators", desc: "50T to 100T class for heavy digging.", img: "/assets/images/hero.png" },
     { title: "Bulldozers", desc: "D8 to D11 equivalents for grading.", img: "/assets/images/bulldozer.png" },
     { title: "Dump Trucks", desc: "Articulated & Rigid haulers.", img: "/assets/images/dump_truck.png" },
-    { title: "Loaders", desc: "High capacity front-end loaders.", img: "https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=600&ixlib=rb-4.0.3" },
+    { title: "Loaders", desc: "High capacity front-end loaders.", img: "/assets/images/hero.png" },
   ];
 
   return (
@@ -173,10 +173,10 @@ const HorizontalScroll = () => {
   };
 
   const projects = [
-    { id: 1, title: "Sector 7 Site Prep", status: "Active", img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600" },
-    { id: 2, title: "Highway Expansion", status: "Active", img: "https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=600" },
-    { id: 3, title: "Urban Demolition", status: "Completed", img: "https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=80&w=600" },
-    { id: 4, title: "Quarry Operations", status: "Completed", img: "https://images.unsplash.com/photo-1580982327559-c1202864eb05?auto=format&fit=crop&q=80&w=600" },
+    { id: 1, title: "Sector 7 Site Prep", status: "Active", img: "/assets/images/hero.png" },
+    { id: 2, title: "Highway Expansion", status: "Active", img: "/assets/images/bulldozer.png" },
+    { id: 3, title: "Urban Demolition", status: "Completed", img: "/assets/images/dump_truck.png" },
+    { id: 4, title: "Quarry Operations", status: "Completed", img: "/assets/images/hero.png" },
   ];
 
   return (

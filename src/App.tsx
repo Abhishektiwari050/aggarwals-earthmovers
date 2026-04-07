@@ -7,6 +7,7 @@ import Home from "./pages/Home";
 import Services from "./pages/Services";
 import Projects from "./pages/Projects";
 import About from "./pages/About";
+import Contact from "./pages/Contact";
 
 import { useEffect } from "react";
 import Lenis from "lenis";
@@ -22,6 +23,7 @@ function App() {
       wheelMultiplier: 1,
       touchMultiplier: 2,
       infinite: false,
+      syncTouch: true,
     });
 
     function raf(time: number) {
@@ -45,6 +47,7 @@ function App() {
             <Route path="services" element={<Services />} />
             <Route path="projects" element={<Projects />} />
             <Route path="about" element={<About />} />
+            <Route path="contact" element={<Contact />} />
             <Route path="*" element={<Home />} />
           </Route>
         </Routes>

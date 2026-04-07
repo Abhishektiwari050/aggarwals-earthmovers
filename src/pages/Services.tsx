@@ -8,13 +8,13 @@ export default function Services() {
       id: "01",
       title: "Precision Earthmoving",
       desc: "Total landscape engineering and topographical restructuring for heavy industrial zones. We utilize GPS-guided grading and 50T+ excavators to ensure millimeter precision on massive scales.",
-      img: "https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=1200&ixlib=rb-4.0.3"
+      img: "/assets/images/hero.png"
     },
     {
       id: "02",
       title: "Structural Demolition",
       desc: "Safe, systematic removal of complex industrial structures. Our high-reach arms and hydro-fracturing techniques mitigate hazardous risks while maximizing material recovery.",
-      img: "https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=80&w=1200&ixlib=rb-4.0.3"
+      img: "/assets/images/bulldozer.png"
     },
     {
       id: "03",

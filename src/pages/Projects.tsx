@@ -3,12 +3,12 @@ import { motion } from "motion/react";
 
 export default function Projects() {
   const projects = [
-    { id: 1, title: "Sector 7 Site Prep", status: "Active", span: "col-span-1 md:col-span-2 row-span-2", img: "https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=1200&ixlib=rb-4.0.3" },
-    { id: 2, title: "Highway Expansion", status: "Active", span: "col-span-1 row-span-1", img: "https://images.unsplash.com/photo-1579412690850-bd41cd0af397?auto=format&fit=crop&q=80&w=600&ixlib=rb-4.0.3" },
-    { id: 3, title: "Urban Demolition", status: "Completed", span: "col-span-1 row-span-1", img: "https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=80&w=600&ixlib=rb-4.0.3" },
-    { id: 4, title: "Quarry Operations", status: "Completed", span: "col-span-1 row-span-2", img: "https://images.unsplash.com/photo-1580982327559-c1202864eb05?auto=format&fit=crop&q=80&w=600&ixlib=rb-4.0.3" },
-    { id: 5, title: "Bridge Foundation", status: "Active", span: "col-span-1 md:col-span-2 row-span-1", img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=1200&ixlib=rb-4.0.3" },
-    { id: 6, title: "Dam Reinforcement", status: "Completed", span: "col-span-1 md:col-span-3 row-span-2", img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=1600&ixlib=rb-4.0.3" },
+    { id: 1, title: "Sector 7 Site Prep", status: "Active", span: "col-span-1 md:col-span-2 row-span-2", img: "/assets/images/hero.png" },
+    { id: 2, title: "Highway Expansion", status: "Active", span: "col-span-1 row-span-1", img: "/assets/images/bulldozer.png" },
+    { id: 3, title: "Urban Demolition", status: "Completed", span: "col-span-1 row-span-1", img: "/assets/images/dump_truck.png" },
+    { id: 4, title: "Quarry Operations", status: "Completed", span: "col-span-1 row-span-2", img: "/assets/images/hero.png" },
+    { id: 5, title: "Bridge Foundation", status: "Active", span: "col-span-1 md:col-span-2 row-span-1", img: "/assets/images/bulldozer.png" },
+    { id: 6, title: "Dam Reinforcement", status: "Completed", span: "col-span-1 md:col-span-3 row-span-2", img: "/assets/images/dump_truck.png" },
   ];
 
   return (
